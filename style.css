@@ -432,3 +432,11 @@ button {
     font-weight: bold;
     font-size: 1.2rem;
 }
+
+.footer::after {
+    content: "Projeto acadêmico desenvolvido por estudantes de Ciência da Computação do Uni-FACEF. Este não é o site oficial do Trote Solidário.";
+    display: block;
+    margin-top: 10px;
+    font-size: 0.85rem;
+    opacity: 0.85;
+}
