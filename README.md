@@ -13,4 +13,4 @@ HTML, CSS e JavaScript, sem frameworks.
 
 ## Como abrir
 
-Baixe o repositório e abra o arquivo `site-trote-uce/index.html` no navegador.
+Baixe o repositório e abra o arquivo `index.html` no navegador.
