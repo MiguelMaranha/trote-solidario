@@ -2,6 +2,10 @@
 
 Site de várias páginas sobre o Trote Solidário 2026 da Uni-FACEF, desenvolvido como atividade do curso de Ciência da Computação.
 
+Site no ar: https://miguelmaranha.github.io/trote-solidario/
+
+Projeto acadêmico, não é o site oficial do Trote Solidário.
+
 ## O que o site tem
 
 - 8 páginas: início, introdução, formato, equipes, provas e metas, integração, cronograma e calculadora
